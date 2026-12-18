@@ -1,19 +1,7 @@
-# 🔥 SHEESH Obfuscator v3.0 PREMIUM
 
-Advanced Python Protection & EXE Builder Suite
+## Ins
+//AI WARNING - THIS PROJECT IS FULLY AI GENERATED
 
-## Features
-
-- 19 Obfuscation Modules
-- 4 Encryption Methods + Multi-Layer Support (1-5 passes)
-- PyInstaller EXE Builder Integration
-- Modern GUI with Real-time Progress Tracking
-- Preset Modes (Light/Medium/Maximum)
-- Automatic Import Scanning
-- Icon Extraction from Existing EXE Files
-- Custom Data & Hidden Import Management
-
-## Installation
 
 ```bash
 pip install -r requirements.txt
